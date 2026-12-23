@@ -40,7 +40,7 @@ The main purpose of this task is to practice CSS transforms and understand how 3
 1. Clone the repository:
 
    ```bash
-   git clone 3d-Cards-Task
+   git clone https://github.com/FadyAdel310/3d-Cards-Task.git
    ```
 
 2. Open the project folder.
